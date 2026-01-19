@@ -1,0 +1,8 @@
+{
+  "name": "SoulLink - Spiritual Connection",
+  "description": "A production-grade spiritual platform to record audio/video prayers, share text intentions, and support spiritual teachers through community donations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
